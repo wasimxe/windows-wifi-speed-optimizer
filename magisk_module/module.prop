@@ -1,0 +1,6 @@
+id=network_stability_fix
+name=Network Stability & Speed Fix
+version=1.0
+versionCode=1
+author=TanveerAnsari
+description=Fixes WiFi/Hotspot stability issues and optimizes TCP for speed
